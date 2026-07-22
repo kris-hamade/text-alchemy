@@ -76,3 +76,4 @@ jobs:
       with:
         name: text-alchemy-package
         path: text-alchemy-*.tgz
+          retention-days: 3
